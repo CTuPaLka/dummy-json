@@ -1,0 +1,831 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESLint Dashboard - Отчет по ошибкам</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        .header .timestamp {
+            opacity: 0.8;
+            font-size: 0.9em;
+        }
+        
+        .trend-indicator {
+            display: inline-block;
+            margin-left: 15px;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            font-weight: bold;
+        }
+        
+        .trend-improving {
+            background: rgba(46, 204, 113, 0.2);
+            color: #27ae60;
+        }
+        
+        .trend-worsening {
+            background: rgba(231, 76, 60, 0.2);
+            color: #c0392b;
+        }
+        
+        .trend-stable {
+            background: rgba(52, 152, 219, 0.2);
+            color: #2980b9;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            padding: 30px;
+            background: #f8f9fa;
+        }
+        
+        .stat-card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease;
+            position: relative;
+        }
+        
+        .stat-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .stat-number {
+            font-size: 2.5em;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .stat-label {
+            color: #666;
+            font-size: 0.9em;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .stat-change {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            font-size: 0.8em;
+            padding: 2px 6px;
+            border-radius: 10px;
+            font-weight: bold;
+        }
+        
+        .change-positive {
+            background: rgba(231, 76, 60, 0.1);
+            color: #e74c3c;
+        }
+        
+        .change-negative {
+            background: rgba(46, 204, 113, 0.1);
+            color: #27ae60;
+        }
+        
+        .change-neutral {
+            background: rgba(149, 165, 166, 0.1);
+            color: #7f8c8d;
+        }
+        
+        .errors { color: #e74c3c; }
+        .warnings { color: #f39c12; }
+        .files { color: #3498db; }
+        .total { color: #9b59b6; }
+        
+        .charts-section {
+            padding: 30px;
+        }
+        
+        .chart-container {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+        
+        .chart-title {
+            font-size: 1.5em;
+            margin-bottom: 20px;
+            color: #2c3e50;
+            text-align: center;
+        }
+        
+        .trends-section {
+            padding: 30px;
+            background: #f1f3f4;
+        }
+        
+        .trend-summary {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+        
+        .trend-summary h3 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+        }
+        
+        .trend-metrics {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+        
+        .trend-metric {
+            text-align: center;
+            padding: 10px;
+            background: #f8f9fa;
+            border-radius: 8px;
+        }
+        
+        .trend-metric-value {
+            font-size: 1.2em;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        
+        .trend-metric-label {
+            font-size: 0.8em;
+            color: #666;
+        }
+        
+        .tables-section {
+            padding: 30px;
+            background: #f8f9fa;
+        }
+        
+        .table-container {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+        
+        .table-title {
+            font-size: 1.5em;
+            margin-bottom: 20px;
+            color: #2c3e50;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+        }
+        
+        th {
+            background: #f8f9fa;
+            font-weight: 600;
+            color: #2c3e50;
+        }
+        
+        tr:hover {
+            background: #f8f9fa;
+        }
+        
+        .badge {
+            padding: 4px 8px;
+            border-radius: 12px;
+            font-size: 0.8em;
+            font-weight: bold;
+        }
+        
+        .badge-error {
+            background: #ffebee;
+            color: #c62828;
+        }
+        
+        .badge-warning {
+            background: #fff3e0;
+            color: #ef6c00;
+        }
+        
+        .file-path {
+            font-family: 'Monaco', 'Menlo', monospace;
+            font-size: 0.9em;
+            color: #666;
+        }
+        
+        .action-buttons {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            display: flex;
+            gap: 10px;
+            flex-direction: column;
+        }
+        
+        .action-button {
+            background: #3498db;
+            color: white;
+            border: none;
+            padding: 15px 20px;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            transition: all 0.3s ease;
+            font-size: 0.9em;
+            white-space: nowrap;
+        }
+        
+        .action-button:hover {
+            background: #2980b9;
+            transform: translateY(-2px);
+        }
+        
+        .action-button.download {
+            background: #27ae60;
+        }
+        
+        .action-button.download:hover {
+            background: #229954;
+        }
+        
+        .action-button.regenerate {
+            background: #e67e22;
+        }
+        
+        .action-button.regenerate:hover {
+            background: #d35400;
+        }
+        
+        .status-message {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            padding: 15px 20px;
+            border-radius: 10px;
+            color: white;
+            font-weight: bold;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            z-index: 1000;
+        }
+        
+        .status-success {
+            background: #27ae60;
+        }
+        
+        .status-error {
+            background: #e74c3c;
+        }
+        
+        @media (max-width: 768px) {
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .header h1 {
+                font-size: 2em;
+            }
+            
+            .trend-metrics {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .action-buttons {
+                bottom: 10px;
+                right: 10px;
+            }
+            
+            .action-button {
+                padding: 12px 16px;
+                font-size: 0.8em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📊 ESLint Dashboard
+                <span class="trend-indicator trend-improving">📉 Улучшение</span>
+            </h1>
+            <div class="timestamp">Отчет сгенерирован: 18.07.2025, 14:08:58</div>
+        </div>
+        
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-number errors">1473</div>
+                <div class="stat-label">Ошибок</div>
+                <div class="stat-change change-negative">-2445</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number warnings">320</div>
+                <div class="stat-label">Предупреждений</div>
+                <div class="stat-change change-negative">-22</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number files">346</div>
+                <div class="stat-label">Файлов с проблемами</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number total">1793</div>
+                <div class="stat-label">Всего проблем</div>
+                <div class="stat-change change-negative">-2467</div>
+            </div>
+        </div>
+        
+        
+        <div class="trends-section">
+            <div class="trend-summary">
+                <h3>📈 Анализ трендов</h3>
+                <div class="trend-metrics">
+                    <div class="trend-metric">
+                        <div class="trend-metric-value">4</div>
+                        <div class="trend-metric-label">Дней анализа</div>
+                    </div>
+                    <div class="trend-metric">
+                        <div class="trend-metric-value">2025-07-18</div>
+                        <div class="trend-metric-label">Начало</div>
+                    </div>
+                    <div class="trend-metric">
+                        <div class="trend-metric-value">2025-07-18</div>
+                        <div class="trend-metric-label">Конец</div>
+                    </div>
+                    <div class="trend-metric">
+                        <div class="trend-metric-value">-2467</div>
+                        <div class="trend-metric-label">Изменение</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        
+        <div class="charts-section">
+            <div class="chart-container">
+                <div class="chart-title">Распределение проблем по типам</div>
+                <canvas id="errorTypesChart" width="400" height="200"></canvas>
+            </div>
+            
+            <div class="chart-container">
+                <div class="chart-title">Соотношение ошибок и предупреждений</div>
+                <canvas id="severityChart" width="400" height="200"></canvas>
+            </div>
+            
+            
+            <div class="chart-container">
+                <div class="chart-title">Динамика проблем во времени</div>
+                <canvas id="trendChart" width="400" height="200"></canvas>
+            </div>
+            
+        </div>
+        
+        <div class="tables-section">
+            <div class="table-container">
+                <div class="table-title">Топ-15 правил с ошибками</div>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Правило</th>
+                            <th>Ошибки</th>
+                            <th>Предупреждения</th>
+                            <th>Всего</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        
+                            <tr>
+                                <td><code>curly</code></td>
+                                <td><span class="badge badge-error">266</span></td>
+                                <td><span class="badge badge-warning">0</span></td>
+                                <td><strong>266</strong></td>
+                            </tr>
+                        
+                            <tr>
+                                <td><code>unicorn/no-null</code></td>
+                                <td><span class="badge badge-error">226</span></td>
+                                <td><span class="badge badge-warning">0</span></td>
+                                <td><strong>226</strong></td>
+                            </tr>
+                        
+                            <tr>
+                                <td><code>@typescript-eslint/prefer-nullish-coalescing</code></td>
+                                <td><span class="badge badge-error">136</span></td>
+                                <td><span class="badge badge-warning">0</span></td>
+                                <td><strong>136</strong></td>
+                            </tr>
+                        
+                            <tr>
+                                <td><code>security/detect-object-injection</code></td>
+                                <td><span class="badge badge-error">0</span></td>
+                                <td><span class="badge badge-warning">129</span></td>
+                                <td><strong>129</strong></td>
+                            </tr>
+                        
+                            <tr>
+                                <td><code>promise/always-return</code></td>
+                                <td><span class="badge badge-error">107</span></td>
+                                <td><span class="badge badge-warning">0</span></td>
+                                <td><strong>107</strong></td>
+                            </tr>
+                        
+                            <tr>
+                                <td><code>unicorn/no-console-spaces</code></td>
+                                <td><span class="badge badge-error">103</span></td>
+                                <td><span class="badge badge-warning">0</span></td>
+                                <td><strong>103</strong></td>
+                            </tr>
+                        
+                            <tr>
+                                <td><code>@typescript-eslint/no-explicit-any</code></td>
+                                <td><span class="badge badge-error">0</span></td>
+                                <td><span class="badge badge-warning">76</span></td>
+                                <td><strong>76</strong></td>
+                            </tr>
+                        
+                            <tr>
+                                <td><code>@typescript-eslint/no-floating-promises</code></td>
+                                <td><span class="badge badge-error">75</span></td>
+                                <td><span class="badge badge-warning">0</span></td>
+                                <td><strong>75</strong></td>
+                            </tr>
+                        
+                            <tr>
+                                <td><code>quote-props</code></td>
+                                <td><span class="badge badge-error">47</span></td>
+                                <td><span class="badge badge-warning">0</span></td>
+                                <td><strong>47</strong></td>
+                            </tr>
+                        
+                            <tr>
+                                <td><code>unicorn/consistent-destructuring</code></td>
+                                <td><span class="badge badge-error">43</span></td>
+                                <td><span class="badge badge-warning">0</span></td>
+                                <td><strong>43</strong></td>
+                            </tr>
+                        
+                            <tr>
+                                <td><code>promise/catch-or-return</code></td>
+                                <td><span class="badge badge-error">42</span></td>
+                                <td><span class="badge badge-warning">0</span></td>
+                                <td><strong>42</strong></td>
+                            </tr>
+                        
+                            <tr>
+                                <td><code>react-hooks/exhaustive-deps</code></td>
+                                <td><span class="badge badge-error">0</span></td>
+                                <td><span class="badge badge-warning">38</span></td>
+                                <td><strong>38</strong></td>
+                            </tr>
+                        
+                            <tr>
+                                <td><code>jsx-a11y/click-events-have-key-events</code></td>
+                                <td><span class="badge badge-error">32</span></td>
+                                <td><span class="badge badge-warning">0</span></td>
+                                <td><strong>32</strong></td>
+                            </tr>
+                        
+                            <tr>
+                                <td><code>@typescript-eslint/no-misused-promises</code></td>
+                                <td><span class="badge badge-error">29</span></td>
+                                <td><span class="badge badge-warning">0</span></td>
+                                <td><strong>29</strong></td>
+                            </tr>
+                        
+                            <tr>
+                                <td><code>unicorn/prefer-optional-catch-binding</code></td>
+                                <td><span class="badge badge-error">29</span></td>
+                                <td><span class="badge badge-warning">0</span></td>
+                                <td><strong>29</strong></td>
+                            </tr>
+                        
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="table-container">
+                <div class="table-title">Топ-15 файлов с проблемами</div>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Файл</th>
+                            <th>Ошибки</th>
+                            <th>Предупреждения</th>
+                            <th>Всего</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        
+                            <tr>
+                                <td class="file-path">/helpers/api/legal-client/index.ts</td>
+                                <td><span class="badge badge-error">45</span></td>
+                                <td><span class="badge badge-warning">0</span></td>
+                                <td><strong>45</strong></td>
+                            </tr>
+                        
+                            <tr>
+                                <td class="file-path">/helpers/api/legal-checkout/index.ts</td>
+                                <td><span class="badge badge-error">39</span></td>
+                                <td><span class="badge badge-warning">0</span></td>
+                                <td><strong>39</strong></td>
+                            </tr>
+                        
+                            <tr>
+                                <td class="file-path">/components/page-components/newsletter-page/newsletter-table/message-container/index.tsx</td>
+                                <td><span class="badge badge-error">22</span></td>
+                                <td><span class="badge badge-warning">13</span></td>
+                                <td><strong>35</strong></td>
+                            </tr>
+                        
+                            <tr>
+                                <td class="file-path">/helpers/api/physical-client/index.ts</td>
+                                <td><span class="badge badge-error">33</span></td>
+                                <td><span class="badge badge-warning">0</span></td>
+                                <td><strong>33</strong></td>
+                            </tr>
+                        
+                            <tr>
+                                <td class="file-path">/helpers/api/staff/index.ts</td>
+                                <td><span class="badge badge-error">31</span></td>
+                                <td><span class="badge badge-warning">0</span></td>
+                                <td><strong>31</strong></td>
+                            </tr>
+                        
+                            <tr>
+                                <td class="file-path">/components/layouts-components/header/password-changer/index.tsx</td>
+                                <td><span class="badge badge-error">16</span></td>
+                                <td><span class="badge badge-warning">13</span></td>
+                                <td><strong>29</strong></td>
+                            </tr>
+                        
+                            <tr>
+                                <td class="file-path">/helpers/api/staff-checkout/index.ts</td>
+                                <td><span class="badge badge-error">27</span></td>
+                                <td><span class="badge badge-warning">2</span></td>
+                                <td><strong>29</strong></td>
+                            </tr>
+                        
+                            <tr>
+                                <td class="file-path">/components/page-components/(accreditation-security-flow)/accreditation-page/legal/ui/accreditation-filter/settings-modal/settings-action/index.tsx</td>
+                                <td><span class="badge badge-error">15</span></td>
+                                <td><span class="badge badge-warning">11</span></td>
+                                <td><strong>26</strong></td>
+                            </tr>
+                        
+                            <tr>
+                                <td class="file-path">/helpers/api/foreign-checkout/index.ts</td>
+                                <td><span class="badge badge-error">25</span></td>
+                                <td><span class="badge badge-warning">0</span></td>
+                                <td><strong>25</strong></td>
+                            </tr>
+                        
+                            <tr>
+                                <td class="file-path">/helpers/api/physical-checkout/index.ts</td>
+                                <td><span class="badge badge-error">25</span></td>
+                                <td><span class="badge badge-warning">0</span></td>
+                                <td><strong>25</strong></td>
+                            </tr>
+                        
+                            <tr>
+                                <td class="file-path">/store/form/store.ts</td>
+                                <td><span class="badge badge-error">19</span></td>
+                                <td><span class="badge badge-warning">5</span></td>
+                                <td><strong>24</strong></td>
+                            </tr>
+                        
+                            <tr>
+                                <td class="file-path">/utils/cookie.utils.ts</td>
+                                <td><span class="badge badge-error">15</span></td>
+                                <td><span class="badge badge-warning">7</span></td>
+                                <td><strong>22</strong></td>
+                            </tr>
+                        
+                            <tr>
+                                <td class="file-path">/helpers/api/foreign-client/index.ts</td>
+                                <td><span class="badge badge-error">21</span></td>
+                                <td><span class="badge badge-warning">0</span></td>
+                                <td><strong>21</strong></td>
+                            </tr>
+                        
+                            <tr>
+                                <td class="file-path">/hooks/useQuery.hook.ts</td>
+                                <td><span class="badge badge-error">14</span></td>
+                                <td><span class="badge badge-warning">6</span></td>
+                                <td><strong>20</strong></td>
+                            </tr>
+                        
+                            <tr>
+                                <td class="file-path">/helpers/api/application-checkout/index.ts</td>
+                                <td><span class="badge badge-error">19</span></td>
+                                <td><span class="badge badge-warning">0</span></td>
+                                <td><strong>19</strong></td>
+                            </tr>
+                        
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    
+    <div class="action-buttons">
+        <button class="action-button regenerate" onclick="regenerateReport()">🔄 Перегенерировать</button>
+        <button class="action-button download" onclick="downloadHTML()">📥 Скачать HTML</button>
+        <button class="action-button" onclick="location.reload()">🔄 Обновить</button>
+    </div>
+    
+    <div id="statusMessage" class="status-message"></div>
+    
+    <script>
+        // График типов ошибок
+        const errorTypesCtx = document.getElementById('errorTypesChart').getContext('2d');
+        new Chart(errorTypesCtx, {
+            type: 'bar',
+            data: {
+                labels: ["curly","unicorn/no-null","@typescript-eslint/prefer-nullish-coalescing","security/detect-object-injection","promise/always-return","unicorn/no-console-spaces","@typescript-eslint/no-explicit-any","@typescript-eslint/no-floating-promises","quote-props","unicorn/consistent-destructuring"],
+                datasets: [{
+                    label: 'Всего проблем',
+                    data: [266,226,136,129,107,103,76,75,47,43],
+                    backgroundColor: 'rgba(155, 89, 182, 0.8)',
+                    borderColor: 'rgba(155, 89, 182, 1)',
+                    borderWidth: 1
+                }]
+            },
+            options: {
+                responsive: true,
+                scales: {
+                    y: {
+                        beginAtZero: true
+                    }
+                }
+            }
+        });
+        
+        // График соотношения ошибок и предупреждений
+        const severityCtx = document.getElementById('severityChart').getContext('2d');
+        new Chart(severityCtx, {
+            type: 'doughnut',
+            data: {
+                labels: ['Ошибки', 'Предупреждения'],
+                datasets: [{
+                    data: [1473, 320],
+                    backgroundColor: [
+                        'rgba(231, 76, 60, 0.8)',
+                        'rgba(243, 156, 18, 0.8)'
+                    ],
+                    borderColor: [
+                        'rgba(231, 76, 60, 1)',
+                        'rgba(243, 156, 18, 1)'
+                    ],
+                    borderWidth: 2
+                }]
+            },
+            options: {
+                responsive: true,
+                plugins: {
+                    legend: {
+                        position: 'bottom'
+                    }
+                }
+            }
+        });
+        
+        
+        // График трендов
+        const trendCtx = document.getElementById('trendChart').getContext('2d');
+        new Chart(trendCtx, {
+            type: 'line',
+            data: {
+                labels: ["2025-07-18","2025-07-18","2025-07-18","2025-07-18"],
+                datasets: [
+                    {
+                        label: 'Всего проблем',
+                        data: [4260,2966,1809,1793],
+                        borderColor: 'rgba(155, 89, 182, 1)',
+                        backgroundColor: 'rgba(155, 89, 182, 0.1)',
+                        tension: 0.4
+                    },
+                    {
+                        label: 'Ошибки',
+                        data: [3918,2626,1488,1473],
+                        borderColor: 'rgba(231, 76, 60, 1)',
+                        backgroundColor: 'rgba(231, 76, 60, 0.1)',
+                        tension: 0.4
+                    },
+                    {
+                        label: 'Предупреждения',
+                        data: [342,340,321,320],
+                        borderColor: 'rgba(243, 156, 18, 1)',
+                        backgroundColor: 'rgba(243, 156, 18, 0.1)',
+                        tension: 0.4
+                    }
+                ]
+            },
+            options: {
+                responsive: true,
+                scales: {
+                    y: {
+                        beginAtZero: true
+                    }
+                },
+                plugins: {
+                    legend: {
+                        position: 'bottom'
+                    }
+                }
+            }
+        });
+        
+        
+        // Функция перегенерации отчета
+        async function regenerateReport() {
+            showStatus('🔄 Перегенерация отчета...', 'status-success');
+            
+            try {
+                const response = await fetch('/regenerate', { method: 'POST' });
+                if (response.ok) {
+                    showStatus('✅ Отчет перегенерирован!', 'status-success');
+                    setTimeout(() => location.reload(), 2000);
+                } else {
+                    showStatus('❌ Ошибка перегенерации', 'status-error');
+                }
+            } catch (error) {
+                showStatus('❌ Ошибка сети', 'status-error');
+            }
+        }
+        
+        // Функция скачивания HTML
+        function downloadHTML() {
+            const link = document.createElement('a');
+            link.href = '/download';
+            link.download = 'lint-dashboard.html';
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            showStatus('📥 HTML скачивается...', 'status-success');
+        }
+        
+        // Функция показа статуса
+        function showStatus(message, className) {
+            const statusEl = document.getElementById('statusMessage');
+            statusEl.textContent = message;
+            statusEl.className = 'status-message ' + className;
+            statusEl.style.opacity = '1';
+            
+            setTimeout(() => {
+                statusEl.style.opacity = '0';
+            }, 3000);
+        }
+        
+        // Автообновление каждые 30 секунд
+        setInterval(() => {
+            location.reload();
+        }, 30000);
+    </script>
+</body>
+</html>

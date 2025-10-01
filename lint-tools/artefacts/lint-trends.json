@@ -1,0 +1,382 @@
+[
+  {
+    "timestamp": "2025-07-18T08:26:00.775Z",
+    "date": "2025-07-18",
+    "summary": {
+      "totalFiles": 653,
+      "filesWithIssues": 479,
+      "totalErrors": 3918,
+      "totalWarnings": 342,
+      "totalIssues": 4260
+    },
+    "topRules": [
+      {
+        "rule": "prettier/prettier",
+        "total": 1815
+      },
+      {
+        "rule": "curly",
+        "total": 425
+      },
+      {
+        "rule": "unicorn/no-null",
+        "total": 238
+      },
+      {
+        "rule": "@typescript-eslint/prefer-nullish-coalescing",
+        "total": 153
+      },
+      {
+        "rule": "security/detect-object-injection",
+        "total": 140
+      },
+      {
+        "rule": "no-tabs",
+        "total": 134
+      },
+      {
+        "rule": "promise/always-return",
+        "total": 108
+      },
+      {
+        "rule": "unicorn/no-console-spaces",
+        "total": 105
+      },
+      {
+        "rule": "@typescript-eslint/no-explicit-any",
+        "total": 88
+      },
+      {
+        "rule": "@typescript-eslint/no-floating-promises",
+        "total": 77
+      }
+    ],
+    "topFiles": [
+      {
+        "file": "/components/layouts-components/chat-layout/index.tsx",
+        "total": 319
+      },
+      {
+        "file": "/helpers/api/legal-client/index.ts",
+        "total": 112
+      },
+      {
+        "file": "/lib/fetch-instance.ts",
+        "total": 103
+      },
+      {
+        "file": "/helpers/api/legal-checkout/index.ts",
+        "total": 98
+      },
+      {
+        "file": "/helpers/api/physical-client/index.ts",
+        "total": 91
+      },
+      {
+        "file": "/helpers/api/physical-checkout/index.ts",
+        "total": 69
+      },
+      {
+        "file": "/helpers/api/foreign-checkout/index.ts",
+        "total": 62
+      },
+      {
+        "file": "/helpers/api/foreign-client/index.ts",
+        "total": 59
+      },
+      {
+        "file": "/modules/accreditation/affiliate-companies/index.tsx",
+        "total": 51
+      },
+      {
+        "file": "/helpers/api/application-checkout/index.ts",
+        "total": 50
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-07-18T09:43:24.958Z",
+    "date": "2025-07-18",
+    "summary": {
+      "totalFiles": 646,
+      "filesWithIssues": 411,
+      "totalErrors": 2626,
+      "totalWarnings": 340,
+      "totalIssues": 2966
+    },
+    "topRules": [
+      {
+        "rule": "prettier/prettier",
+        "total": 1053
+      },
+      {
+        "rule": "curly",
+        "total": 276
+      },
+      {
+        "rule": "unicorn/no-null",
+        "total": 237
+      },
+      {
+        "rule": "@typescript-eslint/prefer-nullish-coalescing",
+        "total": 153
+      },
+      {
+        "rule": "security/detect-object-injection",
+        "total": 138
+      },
+      {
+        "rule": "promise/always-return",
+        "total": 108
+      },
+      {
+        "rule": "unicorn/no-console-spaces",
+        "total": 103
+      },
+      {
+        "rule": "@typescript-eslint/no-explicit-any",
+        "total": 88
+      },
+      {
+        "rule": "@typescript-eslint/no-floating-promises",
+        "total": 77
+      },
+      {
+        "rule": "quote-props",
+        "total": 47
+      }
+    ],
+    "topFiles": [
+      {
+        "file": "/helpers/api/legal-client/index.ts",
+        "total": 112
+      },
+      {
+        "file": "/helpers/api/legal-checkout/index.ts",
+        "total": 98
+      },
+      {
+        "file": "/helpers/api/physical-client/index.ts",
+        "total": 91
+      },
+      {
+        "file": "/helpers/api/physical-checkout/index.ts",
+        "total": 69
+      },
+      {
+        "file": "/helpers/api/foreign-checkout/index.ts",
+        "total": 62
+      },
+      {
+        "file": "/helpers/api/foreign-client/index.ts",
+        "total": 59
+      },
+      {
+        "file": "/modules/accreditation/affiliate-companies/index.tsx",
+        "total": 51
+      },
+      {
+        "file": "/helpers/api/application-checkout/index.ts",
+        "total": 50
+      },
+      {
+        "file": "/modules/accreditation/deals/table/index.tsx",
+        "total": 46
+      },
+      {
+        "file": "/helpers/api/staff-checkout/index.ts",
+        "total": 45
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-07-18T10:35:18.320Z",
+    "date": "2025-07-18",
+    "summary": {
+      "totalFiles": 646,
+      "filesWithIssues": 348,
+      "totalErrors": 1488,
+      "totalWarnings": 321,
+      "totalIssues": 1809
+    },
+    "topRules": [
+      {
+        "rule": "curly",
+        "total": 266
+      },
+      {
+        "rule": "unicorn/no-null",
+        "total": 227
+      },
+      {
+        "rule": "@typescript-eslint/prefer-nullish-coalescing",
+        "total": 141
+      },
+      {
+        "rule": "security/detect-object-injection",
+        "total": 130
+      },
+      {
+        "rule": "promise/always-return",
+        "total": 107
+      },
+      {
+        "rule": "unicorn/no-console-spaces",
+        "total": 103
+      },
+      {
+        "rule": "@typescript-eslint/no-floating-promises",
+        "total": 76
+      },
+      {
+        "rule": "@typescript-eslint/no-explicit-any",
+        "total": 76
+      },
+      {
+        "rule": "quote-props",
+        "total": 47
+      },
+      {
+        "rule": "unicorn/consistent-destructuring",
+        "total": 43
+      }
+    ],
+    "topFiles": [
+      {
+        "file": "/helpers/api/legal-client/index.ts",
+        "total": 45
+      },
+      {
+        "file": "/helpers/api/legal-checkout/index.ts",
+        "total": 39
+      },
+      {
+        "file": "/components/page-components/newsletter-page/newsletter-table/message-container/index.tsx",
+        "total": 35
+      },
+      {
+        "file": "/helpers/api/physical-client/index.ts",
+        "total": 33
+      },
+      {
+        "file": "/helpers/api/staff/index.ts",
+        "total": 31
+      },
+      {
+        "file": "/components/layouts-components/header/password-changer/index.tsx",
+        "total": 29
+      },
+      {
+        "file": "/helpers/api/staff-checkout/index.ts",
+        "total": 29
+      },
+      {
+        "file": "/components/page-components/(accreditation-security-flow)/accreditation-page/legal/ui/accreditation-filter/settings-modal/settings-action/index.tsx",
+        "total": 26
+      },
+      {
+        "file": "/helpers/api/foreign-checkout/index.ts",
+        "total": 25
+      },
+      {
+        "file": "/helpers/api/physical-checkout/index.ts",
+        "total": 25
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-07-18T11:08:58.103Z",
+    "date": "2025-07-18",
+    "summary": {
+      "totalFiles": 646,
+      "filesWithIssues": 346,
+      "totalErrors": 1473,
+      "totalWarnings": 320,
+      "totalIssues": 1793
+    },
+    "topRules": [
+      {
+        "rule": "curly",
+        "total": 266
+      },
+      {
+        "rule": "unicorn/no-null",
+        "total": 226
+      },
+      {
+        "rule": "@typescript-eslint/prefer-nullish-coalescing",
+        "total": 136
+      },
+      {
+        "rule": "security/detect-object-injection",
+        "total": 129
+      },
+      {
+        "rule": "promise/always-return",
+        "total": 107
+      },
+      {
+        "rule": "unicorn/no-console-spaces",
+        "total": 103
+      },
+      {
+        "rule": "@typescript-eslint/no-explicit-any",
+        "total": 76
+      },
+      {
+        "rule": "@typescript-eslint/no-floating-promises",
+        "total": 75
+      },
+      {
+        "rule": "quote-props",
+        "total": 47
+      },
+      {
+        "rule": "unicorn/consistent-destructuring",
+        "total": 43
+      }
+    ],
+    "topFiles": [
+      {
+        "file": "/helpers/api/legal-client/index.ts",
+        "total": 45
+      },
+      {
+        "file": "/helpers/api/legal-checkout/index.ts",
+        "total": 39
+      },
+      {
+        "file": "/components/page-components/newsletter-page/newsletter-table/message-container/index.tsx",
+        "total": 35
+      },
+      {
+        "file": "/helpers/api/physical-client/index.ts",
+        "total": 33
+      },
+      {
+        "file": "/helpers/api/staff/index.ts",
+        "total": 31
+      },
+      {
+        "file": "/components/layouts-components/header/password-changer/index.tsx",
+        "total": 29
+      },
+      {
+        "file": "/helpers/api/staff-checkout/index.ts",
+        "total": 29
+      },
+      {
+        "file": "/components/page-components/(accreditation-security-flow)/accreditation-page/legal/ui/accreditation-filter/settings-modal/settings-action/index.tsx",
+        "total": 26
+      },
+      {
+        "file": "/helpers/api/foreign-checkout/index.ts",
+        "total": 25
+      },
+      {
+        "file": "/helpers/api/physical-checkout/index.ts",
+        "total": 25
+      }
+    ]
+  }
+]

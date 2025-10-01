@@ -1,0 +1,37 @@
+{
+  "name": "eslint-tools",
+  "version": "1.0.0",
+  "description": "Инструменты для анализа и визуализации ESLint отчетов",
+  "main": "index.js",
+  "scripts": {
+    "report": "node scripts/lint-report.js",
+    "dashboard": "node scripts/lint-dashboard.js",
+    "dashboard:no-server": "node scripts/lint-dashboard.js --no-server",
+    "trends": "node scripts/lint-trend.js",
+    "full": "npm run report && npm run trends && npm run dashboard",
+    "help": "node scripts/help.js"
+  },
+  "keywords": [
+    "eslint",
+    "linting",
+    "analysis",
+    "dashboard",
+    "trends",
+    "reports"
+  ],
+  "author": "Andrew Korobka",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {},
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-org/eslint-tools.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-org/eslint-tools/issues"
+  },
+  "homepage": "https://github.com/your-org/eslint-tools#readme"
+} 

@@ -1,0 +1,88 @@
+{
+  "timestamp": "2025-07-18T11:08:58.316Z",
+  "period": {
+    "start": "2025-07-18",
+    "end": "2025-07-18",
+    "days": 4
+  },
+  "changes": {
+    "totalIssues": -2467,
+    "errors": -2445,
+    "warnings": -22,
+    "trendDirection": "📉 Улучшение"
+  },
+  "topRulesChanges": [
+    {
+      "rule": "prettier/prettier",
+      "firstCount": 1815,
+      "lastCount": 0,
+      "change": -1815
+    },
+    {
+      "rule": "curly",
+      "firstCount": 425,
+      "lastCount": 266,
+      "change": -159
+    },
+    {
+      "rule": "unicorn/no-null",
+      "firstCount": 238,
+      "lastCount": 226,
+      "change": -12
+    },
+    {
+      "rule": "@typescript-eslint/prefer-nullish-coalescing",
+      "firstCount": 153,
+      "lastCount": 136,
+      "change": -17
+    },
+    {
+      "rule": "security/detect-object-injection",
+      "firstCount": 140,
+      "lastCount": 129,
+      "change": -11
+    },
+    {
+      "rule": "no-tabs",
+      "firstCount": 134,
+      "lastCount": 0,
+      "change": -134
+    },
+    {
+      "rule": "promise/always-return",
+      "firstCount": 108,
+      "lastCount": 107,
+      "change": -1
+    },
+    {
+      "rule": "unicorn/no-console-spaces",
+      "firstCount": 105,
+      "lastCount": 103,
+      "change": -2
+    },
+    {
+      "rule": "@typescript-eslint/no-explicit-any",
+      "firstCount": 88,
+      "lastCount": 76,
+      "change": -12
+    },
+    {
+      "rule": "@typescript-eslint/no-floating-promises",
+      "firstCount": 77,
+      "lastCount": 75,
+      "change": -2
+    },
+    {
+      "rule": "quote-props",
+      "firstCount": 0,
+      "lastCount": 47,
+      "change": 47
+    },
+    {
+      "rule": "unicorn/consistent-destructuring",
+      "firstCount": 0,
+      "lastCount": 43,
+      "change": 43
+    }
+  ]
+}

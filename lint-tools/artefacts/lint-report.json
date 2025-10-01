@@ -1,0 +1,2600 @@
+{
+  "timestamp": "2025-07-18T11:08:58.103Z",
+  "summary": {
+    "totalFiles": 646,
+    "filesWithIssues": 346,
+    "totalErrors": 1473,
+    "totalWarnings": 320,
+    "totalIssues": 1793
+  },
+  "errorTypes": [
+    {
+      "rule": "curly",
+      "errors": 266,
+      "warnings": 0,
+      "total": 266
+    },
+    {
+      "rule": "unicorn/no-null",
+      "errors": 226,
+      "warnings": 0,
+      "total": 226
+    },
+    {
+      "rule": "@typescript-eslint/prefer-nullish-coalescing",
+      "errors": 136,
+      "warnings": 0,
+      "total": 136
+    },
+    {
+      "rule": "security/detect-object-injection",
+      "errors": 0,
+      "warnings": 129,
+      "total": 129
+    },
+    {
+      "rule": "promise/always-return",
+      "errors": 107,
+      "warnings": 0,
+      "total": 107
+    },
+    {
+      "rule": "unicorn/no-console-spaces",
+      "errors": 103,
+      "warnings": 0,
+      "total": 103
+    },
+    {
+      "rule": "@typescript-eslint/no-explicit-any",
+      "errors": 0,
+      "warnings": 76,
+      "total": 76
+    },
+    {
+      "rule": "@typescript-eslint/no-floating-promises",
+      "errors": 75,
+      "warnings": 0,
+      "total": 75
+    },
+    {
+      "rule": "quote-props",
+      "errors": 47,
+      "warnings": 0,
+      "total": 47
+    },
+    {
+      "rule": "unicorn/consistent-destructuring",
+      "errors": 43,
+      "warnings": 0,
+      "total": 43
+    },
+    {
+      "rule": "promise/catch-or-return",
+      "errors": 42,
+      "warnings": 0,
+      "total": 42
+    },
+    {
+      "rule": "react-hooks/exhaustive-deps",
+      "errors": 0,
+      "warnings": 38,
+      "total": 38
+    },
+    {
+      "rule": "jsx-a11y/click-events-have-key-events",
+      "errors": 32,
+      "warnings": 0,
+      "total": 32
+    },
+    {
+      "rule": "@typescript-eslint/no-misused-promises",
+      "errors": 29,
+      "warnings": 0,
+      "total": 29
+    },
+    {
+      "rule": "unicorn/prefer-optional-catch-binding",
+      "errors": 29,
+      "warnings": 0,
+      "total": 29
+    },
+    {
+      "rule": "jsx-a11y/no-static-element-interactions",
+      "errors": 28,
+      "warnings": 0,
+      "total": 28
+    },
+    {
+      "rule": "promise/no-nesting",
+      "errors": 0,
+      "warnings": 23,
+      "total": 23
+    },
+    {
+      "rule": "no-warning-comments",
+      "errors": 0,
+      "warnings": 22,
+      "total": 22
+    },
+    {
+      "rule": "no-duplicate-imports",
+      "errors": 20,
+      "warnings": 0,
+      "total": 20
+    },
+    {
+      "rule": "import/no-named-as-default",
+      "errors": 0,
+      "warnings": 19,
+      "total": 19
+    },
+    {
+      "rule": "@typescript-eslint/require-await",
+      "errors": 17,
+      "warnings": 0,
+      "total": 17
+    },
+    {
+      "rule": "unicorn/no-array-reduce",
+      "errors": 17,
+      "warnings": 0,
+      "total": 17
+    },
+    {
+      "rule": "unicorn/no-useless-undefined",
+      "errors": 15,
+      "warnings": 0,
+      "total": 15
+    },
+    {
+      "rule": "comma-spacing",
+      "errors": 15,
+      "warnings": 0,
+      "total": 15
+    },
+    {
+      "rule": "no-unused-expressions",
+      "errors": 15,
+      "warnings": 0,
+      "total": 15
+    },
+    {
+      "rule": "unicorn/no-typeof-undefined",
+      "errors": 15,
+      "warnings": 0,
+      "total": 15
+    },
+    {
+      "rule": "nonblock-statement-body-position",
+      "errors": 14,
+      "warnings": 0,
+      "total": 14
+    },
+    {
+      "rule": "@typescript-eslint/no-unused-vars",
+      "errors": 13,
+      "warnings": 0,
+      "total": 13
+    },
+    {
+      "rule": "prefer-template",
+      "errors": 13,
+      "warnings": 0,
+      "total": 13
+    },
+    {
+      "rule": "jsx-a11y/no-autofocus",
+      "errors": 9,
+      "warnings": 0,
+      "total": 9
+    },
+    {
+      "rule": "react/no-array-index-key",
+      "errors": 0,
+      "warnings": 9,
+      "total": 9
+    },
+    {
+      "rule": "unicorn/no-await-expression-member",
+      "errors": 9,
+      "warnings": 0,
+      "total": 9
+    },
+    {
+      "rule": "promise/prefer-await-to-callbacks",
+      "errors": 8,
+      "warnings": 0,
+      "total": 8
+    },
+    {
+      "rule": "import/no-duplicates",
+      "errors": 8,
+      "warnings": 0,
+      "total": 8
+    },
+    {
+      "rule": "unicorn/consistent-function-scoping",
+      "errors": 7,
+      "warnings": 0,
+      "total": 7
+    },
+    {
+      "rule": "unicorn/better-regex",
+      "errors": 7,
+      "warnings": 0,
+      "total": 7
+    },
+    {
+      "rule": "unicorn/no-array-callback-reference",
+      "errors": 5,
+      "warnings": 0,
+      "total": 5
+    },
+    {
+      "rule": "no-redeclare",
+      "errors": 5,
+      "warnings": 0,
+      "total": 5
+    },
+    {
+      "rule": "no-nested-ternary",
+      "errors": 5,
+      "warnings": 0,
+      "total": 5
+    },
+    {
+      "rule": "unicorn/prefer-spread",
+      "errors": 5,
+      "warnings": 0,
+      "total": 5
+    },
+    {
+      "rule": "unicorn/no-array-for-each",
+      "errors": 5,
+      "warnings": 0,
+      "total": 5
+    },
+    {
+      "rule": "no-void",
+      "errors": 4,
+      "warnings": 0,
+      "total": 4
+    },
+    {
+      "rule": "unicorn/prefer-array-some",
+      "errors": 4,
+      "warnings": 0,
+      "total": 4
+    },
+    {
+      "rule": "unicorn/explicit-length-check",
+      "errors": 4,
+      "warnings": 0,
+      "total": 4
+    },
+    {
+      "rule": "unicorn/no-abusive-eslint-disable",
+      "errors": 4,
+      "warnings": 0,
+      "total": 4
+    },
+    {
+      "rule": "unicorn/prefer-export-from",
+      "errors": 4,
+      "warnings": 0,
+      "total": 4
+    },
+    {
+      "rule": "@typescript-eslint/prefer-optional-chain",
+      "errors": 3,
+      "warnings": 0,
+      "total": 3
+    },
+    {
+      "rule": "unicorn/no-unused-properties",
+      "errors": 3,
+      "warnings": 0,
+      "total": 3
+    },
+    {
+      "rule": "unicorn/prefer-logical-operator-over-ternary",
+      "errors": 3,
+      "warnings": 0,
+      "total": 3
+    },
+    {
+      "rule": "jsx-a11y/no-noninteractive-element-interactions",
+      "errors": 3,
+      "warnings": 0,
+      "total": 3
+    },
+    {
+      "rule": "unicorn/no-negated-condition",
+      "errors": 3,
+      "warnings": 0,
+      "total": 3
+    },
+    {
+      "rule": "unicorn/prefer-dom-node-append",
+      "errors": 3,
+      "warnings": 0,
+      "total": 3
+    },
+    {
+      "rule": "jsx-a11y/iframe-has-title",
+      "errors": 3,
+      "warnings": 0,
+      "total": 3
+    },
+    {
+      "rule": "eqeqeq",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "rule": "no-throw-literal",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "rule": "react/jsx-pascal-case",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "rule": "security/detect-non-literal-regexp",
+      "errors": 0,
+      "warnings": 2,
+      "total": 2
+    },
+    {
+      "rule": "unknown",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "rule": "new-cap",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "rule": "unicorn/numeric-separators-style",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "rule": "unicorn/prefer-number-properties",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "rule": "prefer-arrow-callback",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "rule": "import/named",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "rule": "unicorn/prefer-object-from-entries",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "rule": "react/jsx-indent",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "rule": "unicorn/catch-error-name",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "rule": "unicorn/switch-case-braces",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "rule": "react/sort-comp",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "rule": "jsx-a11y/label-has-associated-control",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "rule": "import/no-named-as-default-member",
+      "errors": 0,
+      "warnings": 1,
+      "total": 1
+    },
+    {
+      "rule": "security/detect-unsafe-regex",
+      "errors": 0,
+      "warnings": 1,
+      "total": 1
+    },
+    {
+      "rule": "no-useless-escape",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "rule": "unicorn/no-useless-fallback-in-spread",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "rule": "unicorn/no-lonely-if",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "rule": "unicorn/prefer-string-replace-all",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "rule": "unicorn/no-useless-promise-resolve-reject",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "rule": "unicorn/prefer-array-index-of",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "rule": "unicorn/prefer-native-coercion-functions",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "rule": "unicorn/prefer-ternary",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "rule": "unicorn/prefer-dom-node-remove",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "rule": "no-unneeded-ternary",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "rule": "react/no-unknown-property",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "rule": "object-shorthand",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "rule": "unicorn/no-document-cookie",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "rule": "lines-between-class-members",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    }
+  ],
+  "fileStats": [
+    {
+      "file": "/helpers/api/legal-client/index.ts",
+      "errors": 45,
+      "warnings": 0,
+      "total": 45
+    },
+    {
+      "file": "/helpers/api/legal-checkout/index.ts",
+      "errors": 39,
+      "warnings": 0,
+      "total": 39
+    },
+    {
+      "file": "/components/page-components/newsletter-page/newsletter-table/message-container/index.tsx",
+      "errors": 22,
+      "warnings": 13,
+      "total": 35
+    },
+    {
+      "file": "/helpers/api/physical-client/index.ts",
+      "errors": 33,
+      "warnings": 0,
+      "total": 33
+    },
+    {
+      "file": "/helpers/api/staff/index.ts",
+      "errors": 31,
+      "warnings": 0,
+      "total": 31
+    },
+    {
+      "file": "/components/layouts-components/header/password-changer/index.tsx",
+      "errors": 16,
+      "warnings": 13,
+      "total": 29
+    },
+    {
+      "file": "/helpers/api/staff-checkout/index.ts",
+      "errors": 27,
+      "warnings": 2,
+      "total": 29
+    },
+    {
+      "file": "/components/page-components/(accreditation-security-flow)/accreditation-page/legal/ui/accreditation-filter/settings-modal/settings-action/index.tsx",
+      "errors": 15,
+      "warnings": 11,
+      "total": 26
+    },
+    {
+      "file": "/helpers/api/foreign-checkout/index.ts",
+      "errors": 25,
+      "warnings": 0,
+      "total": 25
+    },
+    {
+      "file": "/helpers/api/physical-checkout/index.ts",
+      "errors": 25,
+      "warnings": 0,
+      "total": 25
+    },
+    {
+      "file": "/store/form/store.ts",
+      "errors": 19,
+      "warnings": 5,
+      "total": 24
+    },
+    {
+      "file": "/utils/cookie.utils.ts",
+      "errors": 15,
+      "warnings": 7,
+      "total": 22
+    },
+    {
+      "file": "/helpers/api/foreign-client/index.ts",
+      "errors": 21,
+      "warnings": 0,
+      "total": 21
+    },
+    {
+      "file": "/hooks/useQuery.hook.ts",
+      "errors": 14,
+      "warnings": 6,
+      "total": 20
+    },
+    {
+      "file": "/helpers/api/application-checkout/index.ts",
+      "errors": 19,
+      "warnings": 0,
+      "total": 19
+    },
+    {
+      "file": "/modules/accreditation/affiliate-companies/add-company/add-company-modal/add-company-content/hooks/useAddCompanyLogic.ts",
+      "errors": 19,
+      "warnings": 0,
+      "total": 19
+    },
+    {
+      "file": "/store/query-cache/store.ts",
+      "errors": 6,
+      "warnings": 13,
+      "total": 19
+    },
+    {
+      "file": "/components/page-components/(accreditation-security-flow)/early-accreditation/tabs/main-info.tsx",
+      "errors": 17,
+      "warnings": 0,
+      "total": 17
+    },
+    {
+      "file": "/components/page-components/(accreditation-security-flow)/selected-counterparty/tabs/main-info.tsx",
+      "errors": 17,
+      "warnings": 0,
+      "total": 17
+    },
+    {
+      "file": "/lib/fetch-instance.ts",
+      "errors": 0,
+      "warnings": 16,
+      "total": 16
+    },
+    {
+      "file": "/modules/accreditation/deals/table/index.tsx",
+      "errors": 10,
+      "warnings": 4,
+      "total": 14
+    },
+    {
+      "file": "/modules/accreditation/type-of-activity/store/store.ts",
+      "errors": 14,
+      "warnings": 0,
+      "total": 14
+    },
+    {
+      "file": "/store/entity-worker/provider.tsx",
+      "errors": 8,
+      "warnings": 6,
+      "total": 14
+    },
+    {
+      "file": "/components/ui-components/selectors/drop-menu-search/index.tsx",
+      "errors": 8,
+      "warnings": 5,
+      "total": 13
+    },
+    {
+      "file": "/middleware.ts",
+      "errors": 13,
+      "warnings": 0,
+      "total": 13
+    },
+    {
+      "file": "/store/entity-worker/store.ts",
+      "errors": 12,
+      "warnings": 1,
+      "total": 13
+    },
+    {
+      "file": "/store/user/store.ts",
+      "errors": 13,
+      "warnings": 0,
+      "total": 13
+    },
+    {
+      "file": "/utils/work-tree.utils.ts",
+      "errors": 12,
+      "warnings": 1,
+      "total": 13
+    },
+    {
+      "file": "/components/page-components/invoice-approval/sections/selected-invoice/footer.tsx",
+      "errors": 11,
+      "warnings": 1,
+      "total": 12
+    },
+    {
+      "file": "/components/ui-components/inputs/field/index.tsx",
+      "errors": 6,
+      "warnings": 6,
+      "total": 12
+    },
+    {
+      "file": "/helpers/interfaces/legal.interface.ts",
+      "errors": 12,
+      "warnings": 0,
+      "total": 12
+    },
+    {
+      "file": "/modules/document-viewer/store/store.ts",
+      "errors": 12,
+      "warnings": 0,
+      "total": 12
+    },
+    {
+      "file": "/modules/document-viewer/ui/modal-content/grid-or-frame/file-preview.tsx",
+      "errors": 11,
+      "warnings": 1,
+      "total": 12
+    },
+    {
+      "file": "/components/page-components/(accreditation-user-flow)/foreign-person-page/sections/main-info/form.tsx",
+      "errors": 11,
+      "warnings": 0,
+      "total": 11
+    },
+    {
+      "file": "/components/page-components/(accreditation-user-flow)/legal-pages/legal-entity-page/sections/send-layout/index.tsx",
+      "errors": 11,
+      "warnings": 0,
+      "total": 11
+    },
+    {
+      "file": "/components/ui-components/modals/plain-modal/Modal.tsx",
+      "errors": 10,
+      "warnings": 1,
+      "total": 11
+    },
+    {
+      "file": "/modules/accreditation/bank-requisites/context.tsx",
+      "errors": 11,
+      "warnings": 0,
+      "total": 11
+    },
+    {
+      "file": "/modules/accreditation/criteria/store/store.ts",
+      "errors": 5,
+      "warnings": 6,
+      "total": 11
+    },
+    {
+      "file": "/components/page-components/authorization-layout/recovery-container/index.tsx",
+      "errors": 9,
+      "warnings": 1,
+      "total": 10
+    },
+    {
+      "file": "/components/page-components/authorization-layout/registry-container/index.tsx",
+      "errors": 9,
+      "warnings": 1,
+      "total": 10
+    },
+    {
+      "file": "/modules/accreditation/affiliate-companies/add-company/add-company-modal/add-company-content/index.tsx",
+      "errors": 10,
+      "warnings": 0,
+      "total": 10
+    },
+    {
+      "file": "/modules/accreditation/contracts/table/index.tsx",
+      "errors": 9,
+      "warnings": 1,
+      "total": 10
+    },
+    {
+      "file": "/modules/accreditation/documents/store/provider.tsx",
+      "errors": 10,
+      "warnings": 0,
+      "total": 10
+    },
+    {
+      "file": "/modules/accreditation/sb-documents/store/provider.tsx",
+      "errors": 10,
+      "warnings": 0,
+      "total": 10
+    },
+    {
+      "file": "/modules/download-documents/index.tsx",
+      "errors": 5,
+      "warnings": 5,
+      "total": 10
+    },
+    {
+      "file": "/components/page-components/(accreditation-user-flow)/individual-page/sections/main-info/form.tsx",
+      "errors": 9,
+      "warnings": 0,
+      "total": 9
+    },
+    {
+      "file": "/components/page-components/(accreditation-user-flow)/legal-pages/legal-entity-page/sections/type-of-activity/index.tsx",
+      "errors": 9,
+      "warnings": 0,
+      "total": 9
+    },
+    {
+      "file": "/components/page-components/newsletter-page/sent-table/index.tsx",
+      "errors": 8,
+      "warnings": 1,
+      "total": 9
+    },
+    {
+      "file": "/components/ui-components/modals/plain-modal/index.tsx",
+      "errors": 7,
+      "warnings": 2,
+      "total": 9
+    },
+    {
+      "file": "/components/ui-components/selectors/drop-menu-recursive/index.tsx",
+      "errors": 6,
+      "warnings": 3,
+      "total": 9
+    },
+    {
+      "file": "/components/ui-components/selectors/drop-menu/index.tsx",
+      "errors": 3,
+      "warnings": 6,
+      "total": 9
+    },
+    {
+      "file": "/hooks/useLegalEntitiesMails.hook.ts",
+      "errors": 5,
+      "warnings": 4,
+      "total": 9
+    },
+    {
+      "file": "/hooks/useMails.ts",
+      "errors": 5,
+      "warnings": 4,
+      "total": 9
+    },
+    {
+      "file": "/hooks/usePosition.hook.ts",
+      "errors": 5,
+      "warnings": 4,
+      "total": 9
+    },
+    {
+      "file": "/modules/accreditation/bank-requisites/new-requisite/index.tsx",
+      "errors": 9,
+      "warnings": 0,
+      "total": 9
+    },
+    {
+      "file": "/modules/accreditation/comments/store/provider.tsx",
+      "errors": 9,
+      "warnings": 0,
+      "total": 9
+    },
+    {
+      "file": "/modules/accreditation/criteria/store/provider.tsx",
+      "errors": 9,
+      "warnings": 0,
+      "total": 9
+    },
+    {
+      "file": "/modules/accreditation/documents-uploader/documents-uploader.tsx",
+      "errors": 5,
+      "warnings": 4,
+      "total": 9
+    },
+    {
+      "file": "/modules/accreditation/documents/store/store.ts",
+      "errors": 7,
+      "warnings": 2,
+      "total": 9
+    },
+    {
+      "file": "/modules/accreditation/documents/table-element/index.tsx",
+      "errors": 7,
+      "warnings": 2,
+      "total": 9
+    },
+    {
+      "file": "/modules/accreditation/main-info/store/provider.tsx",
+      "errors": 9,
+      "warnings": 0,
+      "total": 9
+    },
+    {
+      "file": "/components/page-components/(accreditation-security-flow)/accreditation-page/legal/ui/accreditation-filter/index.tsx",
+      "errors": 4,
+      "warnings": 4,
+      "total": 8
+    },
+    {
+      "file": "/components/page-components/(accreditation-security-flow)/selected-foreign/content/sb-documents.tsx",
+      "errors": 8,
+      "warnings": 0,
+      "total": 8
+    },
+    {
+      "file": "/components/page-components/(accreditation-security-flow)/selected-foreign/index.tsx",
+      "errors": 8,
+      "warnings": 0,
+      "total": 8
+    },
+    {
+      "file": "/components/page-components/(accreditation-user-flow)/legal-pages/legal-entity-page/sections/counterparty-main-info/index.tsx",
+      "errors": 8,
+      "warnings": 0,
+      "total": 8
+    },
+    {
+      "file": "/hooks/useMutation.hook.ts",
+      "errors": 3,
+      "warnings": 5,
+      "total": 8
+    },
+    {
+      "file": "/modules/accreditation/bank-requisites/new-requisite/form.tsx",
+      "errors": 8,
+      "warnings": 0,
+      "total": 8
+    },
+    {
+      "file": "/modules/files-display/plain-file-display/converted-display/index.tsx",
+      "errors": 8,
+      "warnings": 0,
+      "total": 8
+    },
+    {
+      "file": "/pages/api/auth/index.ts",
+      "errors": 6,
+      "warnings": 2,
+      "total": 8
+    },
+    {
+      "file": "/store/query-cache/types.d.ts",
+      "errors": 0,
+      "warnings": 8,
+      "total": 8
+    },
+    {
+      "file": "/components/layouts-components/error/index.tsx",
+      "errors": 7,
+      "warnings": 0,
+      "total": 7
+    },
+    {
+      "file": "/components/page-components/(accreditation-security-flow)/early-accreditation/index.tsx",
+      "errors": 7,
+      "warnings": 0,
+      "total": 7
+    },
+    {
+      "file": "/components/page-components/(accreditation-user-flow)/user-accreditation-page/shared/inn-enter/index.tsx",
+      "errors": 6,
+      "warnings": 1,
+      "total": 7
+    },
+    {
+      "file": "/components/page-components/newsletter-page/draft-table/index.tsx",
+      "errors": 6,
+      "warnings": 1,
+      "total": 7
+    },
+    {
+      "file": "/components/ui-components/statuses/status-handler/index.tsx",
+      "errors": 7,
+      "warnings": 0,
+      "total": 7
+    },
+    {
+      "file": "/helpers/interfaces/authorization.interface.ts",
+      "errors": 7,
+      "warnings": 0,
+      "total": 7
+    },
+    {
+      "file": "/modules/accreditation/contract-offer/table/index.tsx",
+      "errors": 7,
+      "warnings": 0,
+      "total": 7
+    },
+    {
+      "file": "/modules/accreditation/documents-uploader/element.tsx",
+      "errors": 6,
+      "warnings": 1,
+      "total": 7
+    },
+    {
+      "file": "/modules/documents-modal/index.tsx",
+      "errors": 6,
+      "warnings": 1,
+      "total": 7
+    },
+    {
+      "file": "/store/entity-worker/selectors.ts",
+      "errors": 0,
+      "warnings": 7,
+      "total": 7
+    },
+    {
+      "file": "/store/features/provider.tsx",
+      "errors": 6,
+      "warnings": 1,
+      "total": 7
+    },
+    {
+      "file": "/store/provider.tsx",
+      "errors": 7,
+      "warnings": 0,
+      "total": 7
+    },
+    {
+      "file": "/components/page-components/(accreditation-security-flow)/accreditation-page/legal/ui/accreditation-filter/settings-modal/index.tsx",
+      "errors": 6,
+      "warnings": 0,
+      "total": 6
+    },
+    {
+      "file": "/components/page-components/(accreditation-security-flow)/accreditation-page/legal/ui/table/accreditation-table.tsx",
+      "errors": 6,
+      "warnings": 0,
+      "total": 6
+    },
+    {
+      "file": "/components/page-components/(accreditation-user-flow)/legal-pages/legal-entity-page/sections/documents/index.tsx",
+      "errors": 4,
+      "warnings": 2,
+      "total": 6
+    },
+    {
+      "file": "/components/page-components/(accreditation-user-flow)/user-accreditation-page/shared/registration-number-enter/index.tsx",
+      "errors": 5,
+      "warnings": 1,
+      "total": 6
+    },
+    {
+      "file": "/components/page-components/(accreditation-user-flow)/user-accreditation-page/shared/snils-enter/index.tsx",
+      "errors": 5,
+      "warnings": 1,
+      "total": 6
+    },
+    {
+      "file": "/components/page-components/black-list-page/index.tsx",
+      "errors": 6,
+      "warnings": 0,
+      "total": 6
+    },
+    {
+      "file": "/components/page-components/invoice-approval/hooks/useColumnInit.hook.tsx",
+      "errors": 4,
+      "warnings": 2,
+      "total": 6
+    },
+    {
+      "file": "/components/ui-components/modals/popup/index.tsx",
+      "errors": 4,
+      "warnings": 2,
+      "total": 6
+    },
+    {
+      "file": "/components/ui-components/paginations/pagination/index.tsx",
+      "errors": 1,
+      "warnings": 5,
+      "total": 6
+    },
+    {
+      "file": "/components/ui-components/paginations/pagination/pagination-items/index.tsx",
+      "errors": 4,
+      "warnings": 2,
+      "total": 6
+    },
+    {
+      "file": "/hooks/useBlackListActions.hook.ts",
+      "errors": 6,
+      "warnings": 0,
+      "total": 6
+    },
+    {
+      "file": "/layouts/default.tsx",
+      "errors": 4,
+      "warnings": 2,
+      "total": 6
+    },
+    {
+      "file": "/modules/accreditation/comments/ui/header/index.tsx",
+      "errors": 4,
+      "warnings": 2,
+      "total": 6
+    },
+    {
+      "file": "/modules/accreditation/sb-documents/store/store.ts",
+      "errors": 6,
+      "warnings": 0,
+      "total": 6
+    },
+    {
+      "file": "/modules/accreditation/type-of-activity/store/provider.tsx",
+      "errors": 6,
+      "warnings": 0,
+      "total": 6
+    },
+    {
+      "file": "/modules/document-viewer/store/provider.tsx",
+      "errors": 5,
+      "warnings": 1,
+      "total": 6
+    },
+    {
+      "file": "/modules/document-viewer/ui/modal-content/loader/index.tsx",
+      "errors": 5,
+      "warnings": 1,
+      "total": 6
+    },
+    {
+      "file": "/modules/download-documents/hooks/useDownloadLogic.ts",
+      "errors": 6,
+      "warnings": 0,
+      "total": 6
+    },
+    {
+      "file": "/pages/api/auth/session.ts",
+      "errors": 6,
+      "warnings": 0,
+      "total": 6
+    },
+    {
+      "file": "/store/slices/work-tree.slice.ts",
+      "errors": 3,
+      "warnings": 3,
+      "total": 6
+    },
+    {
+      "file": "/HOCs/withFeature.hoc.tsx",
+      "errors": 5,
+      "warnings": 0,
+      "total": 5
+    },
+    {
+      "file": "/components/layouts-components/chat-layout/index.tsx",
+      "errors": 4,
+      "warnings": 1,
+      "total": 5
+    },
+    {
+      "file": "/components/layouts-components/navigation-menu/icon-matcher/index.tsx",
+      "errors": 4,
+      "warnings": 1,
+      "total": 5
+    },
+    {
+      "file": "/components/page-components/(accreditation-security-flow)/accreditation-page/foreign/ui/table/index.tsx",
+      "errors": 5,
+      "warnings": 0,
+      "total": 5
+    },
+    {
+      "file": "/components/page-components/(accreditation-security-flow)/early-accreditation/tabs/sb-documents.tsx",
+      "errors": 5,
+      "warnings": 0,
+      "total": 5
+    },
+    {
+      "file": "/components/page-components/(accreditation-security-flow)/selected-counterparty/tabs/sb-documents.tsx",
+      "errors": 5,
+      "warnings": 0,
+      "total": 5
+    },
+    {
+      "file": "/components/page-components/(accreditation-security-flow)/selected-physical/content/main-info.tsx",
+      "errors": 5,
+      "warnings": 0,
+      "total": 5
+    },
+    {
+      "file": "/components/page-components/(accreditation-security-flow)/selected-physical/content/sb-documents.tsx",
+      "errors": 5,
+      "warnings": 0,
+      "total": 5
+    },
+    {
+      "file": "/components/page-components/(accreditation-security-flow)/selected-physical/index.tsx",
+      "errors": 5,
+      "warnings": 0,
+      "total": 5
+    },
+    {
+      "file": "/components/page-components/(accreditation-user-flow)/legal-pages/legal-early-accreditation-page/sections/documents/index.tsx",
+      "errors": 3,
+      "warnings": 2,
+      "total": 5
+    },
+    {
+      "file": "/components/page-components/(accreditation-user-flow)/legal-pages/legal-early-accreditation-page/sections/type-of-activity/index.tsx",
+      "errors": 5,
+      "warnings": 0,
+      "total": 5
+    },
+    {
+      "file": "/components/page-components/authorization-layout/index.tsx",
+      "errors": 2,
+      "warnings": 3,
+      "total": 5
+    },
+    {
+      "file": "/components/page-components/selected-ks/content/requisites/table-info.tsx",
+      "errors": 1,
+      "warnings": 4,
+      "total": 5
+    },
+    {
+      "file": "/helpers/api/application-checkout/model.ts",
+      "errors": 3,
+      "warnings": 2,
+      "total": 5
+    },
+    {
+      "file": "/helpers/api/curators/index.ts",
+      "errors": 5,
+      "warnings": 0,
+      "total": 5
+    },
+    {
+      "file": "/hooks/useDayTimer.hook.ts",
+      "errors": 4,
+      "warnings": 1,
+      "total": 5
+    },
+    {
+      "file": "/modules/accreditation/affiliate-companies/add-company/add-company-modal/index.tsx",
+      "errors": 4,
+      "warnings": 1,
+      "total": 5
+    },
+    {
+      "file": "/modules/accreditation/affiliate-companies/comment-actions/index.tsx",
+      "errors": 5,
+      "warnings": 0,
+      "total": 5
+    },
+    {
+      "file": "/modules/accreditation/affiliate-companies/index.tsx",
+      "errors": 4,
+      "warnings": 1,
+      "total": 5
+    },
+    {
+      "file": "/modules/accreditation/deals/constants/statuses.ts",
+      "errors": 5,
+      "warnings": 0,
+      "total": 5
+    },
+    {
+      "file": "/modules/accreditation/sb-documents/ui/index.tsx",
+      "errors": 5,
+      "warnings": 0,
+      "total": 5
+    },
+    {
+      "file": "/modules/accreditation/sb-documents/ui/table-element/index.tsx",
+      "errors": 5,
+      "warnings": 0,
+      "total": 5
+    },
+    {
+      "file": "/modules/accreditation/send-layout/index.tsx",
+      "errors": 5,
+      "warnings": 0,
+      "total": 5
+    },
+    {
+      "file": "/modules/accreditation/type-of-activity/ui/supply-chooser.tsx",
+      "errors": 4,
+      "warnings": 1,
+      "total": 5
+    },
+    {
+      "file": "/modules/document-viewer/ui/modal-content/index.tsx",
+      "errors": 4,
+      "warnings": 1,
+      "total": 5
+    },
+    {
+      "file": "/store/slices/statuses.slice.ts",
+      "errors": 3,
+      "warnings": 2,
+      "total": 5
+    },
+    {
+      "file": "/utils/dates.utils.ts",
+      "errors": 5,
+      "warnings": 0,
+      "total": 5
+    },
+    {
+      "file": "/components/page-components/(accreditation-security-flow)/accreditation-page/physical/ui/table/index.tsx",
+      "errors": 4,
+      "warnings": 0,
+      "total": 4
+    },
+    {
+      "file": "/components/page-components/(accreditation-security-flow)/selected-counterparty/index.tsx",
+      "errors": 4,
+      "warnings": 0,
+      "total": 4
+    },
+    {
+      "file": "/components/page-components/(accreditation-security-flow)/selected-foreign/content/documents.tsx",
+      "errors": 4,
+      "warnings": 0,
+      "total": 4
+    },
+    {
+      "file": "/components/page-components/(accreditation-user-flow)/user-accreditation-page/physical/table/index.tsx",
+      "errors": 4,
+      "warnings": 0,
+      "total": 4
+    },
+    {
+      "file": "/components/page-components/counterparties-page/ui/legal.tsx",
+      "errors": 3,
+      "warnings": 1,
+      "total": 4
+    },
+    {
+      "file": "/components/page-components/invoice-approval/constants/fields.ts",
+      "errors": 4,
+      "warnings": 0,
+      "total": 4
+    },
+    {
+      "file": "/components/page-components/invoice-approval/sections/columns-view/invoice-card/table.tsx",
+      "errors": 2,
+      "warnings": 2,
+      "total": 4
+    },
+    {
+      "file": "/components/page-components/selected-ks/content/approval-stages/index.tsx",
+      "errors": 3,
+      "warnings": 1,
+      "total": 4
+    },
+    {
+      "file": "/components/ui-components/selectors/drop-menu-recursive/recursion-item/index.tsx",
+      "errors": 4,
+      "warnings": 0,
+      "total": 4
+    },
+    {
+      "file": "/components/ui-components/tables/custom-table/index.tsx",
+      "errors": 0,
+      "warnings": 4,
+      "total": 4
+    },
+    {
+      "file": "/hooks/useMessage.hook.ts",
+      "errors": 2,
+      "warnings": 2,
+      "total": 4
+    },
+    {
+      "file": "/modules/accreditation/actions/store/provider.tsx",
+      "errors": 4,
+      "warnings": 0,
+      "total": 4
+    },
+    {
+      "file": "/modules/accreditation/affiliate-companies/remove-restore-actions/index.tsx",
+      "errors": 3,
+      "warnings": 1,
+      "total": 4
+    },
+    {
+      "file": "/modules/accreditation/main-info/counterparty-info/black-list-history/index.tsx",
+      "errors": 4,
+      "warnings": 0,
+      "total": 4
+    },
+    {
+      "file": "/modules/accreditation/main-info/counterparty-info/company-info/index.tsx",
+      "errors": 4,
+      "warnings": 0,
+      "total": 4
+    },
+    {
+      "file": "/modules/accreditation/main-info/counterparty-info/jobs-info/index.tsx",
+      "errors": 4,
+      "warnings": 0,
+      "total": 4
+    },
+    {
+      "file": "/pages/accreditation/legal/[id].tsx",
+      "errors": 4,
+      "warnings": 0,
+      "total": 4
+    },
+    {
+      "file": "/store/entity-worker/actions.ts",
+      "errors": 4,
+      "warnings": 0,
+      "total": 4
+    },
+    {
+      "file": "/store/entity-worker/type.ts",
+      "errors": 0,
+      "warnings": 4,
+      "total": 4
+    },
+    {
+      "file": "/store/features/store.ts",
+      "errors": 1,
+      "warnings": 3,
+      "total": 4
+    },
+    {
+      "file": "/store/form/provider.tsx",
+      "errors": 4,
+      "warnings": 0,
+      "total": 4
+    },
+    {
+      "file": "/store/user/provider.tsx",
+      "errors": 4,
+      "warnings": 0,
+      "total": 4
+    },
+    {
+      "file": "/utils/file.utils.ts",
+      "errors": 4,
+      "warnings": 0,
+      "total": 4
+    },
+    {
+      "file": "/utils/string.utils.ts",
+      "errors": 4,
+      "warnings": 0,
+      "total": 4
+    },
+    {
+      "file": "/HOCs/withCondition.hoc.tsx",
+      "errors": 3,
+      "warnings": 0,
+      "total": 3
+    },
+    {
+      "file": "/components/layouts-components/error/copy-to-clipboard.tsx",
+      "errors": 3,
+      "warnings": 0,
+      "total": 3
+    },
+    {
+      "file": "/components/page-components/(accreditation-security-flow)/accreditation-page/foreign/store/provider.tsx",
+      "errors": 3,
+      "warnings": 0,
+      "total": 3
+    },
+    {
+      "file": "/components/page-components/(accreditation-security-flow)/accreditation-page/legal/store/provider.tsx",
+      "errors": 3,
+      "warnings": 0,
+      "total": 3
+    },
+    {
+      "file": "/components/page-components/(accreditation-security-flow)/accreditation-page/legal/ui/table/early-accreditation-table.tsx",
+      "errors": 3,
+      "warnings": 0,
+      "total": 3
+    },
+    {
+      "file": "/components/page-components/(accreditation-security-flow)/accreditation-page/physical/store/provider.tsx",
+      "errors": 3,
+      "warnings": 0,
+      "total": 3
+    },
+    {
+      "file": "/components/page-components/(accreditation-security-flow)/selected-foreign/content/criteria.tsx",
+      "errors": 3,
+      "warnings": 0,
+      "total": 3
+    },
+    {
+      "file": "/components/page-components/(accreditation-security-flow)/selected-physical/content/criteria.tsx",
+      "errors": 3,
+      "warnings": 0,
+      "total": 3
+    },
+    {
+      "file": "/components/page-components/(accreditation-user-flow)/legal-pages/legal-early-accreditation-page/sections/application-info/index.tsx",
+      "errors": 3,
+      "warnings": 0,
+      "total": 3
+    },
+    {
+      "file": "/components/page-components/(accreditation-user-flow)/user-accreditation-page/foreign-person/table/index.tsx",
+      "errors": 3,
+      "warnings": 0,
+      "total": 3
+    },
+    {
+      "file": "/components/page-components/(accreditation-user-flow)/user-accreditation-page/legal/table/index.tsx",
+      "errors": 3,
+      "warnings": 0,
+      "total": 3
+    },
+    {
+      "file": "/components/page-components/authorization-layout/password-container/index.tsx",
+      "errors": 3,
+      "warnings": 0,
+      "total": 3
+    },
+    {
+      "file": "/components/page-components/curators-page/table/index.tsx",
+      "errors": 3,
+      "warnings": 0,
+      "total": 3
+    },
+    {
+      "file": "/components/page-components/invoice-approval/sections/columns-view/column/index.tsx",
+      "errors": 1,
+      "warnings": 2,
+      "total": 3
+    },
+    {
+      "file": "/components/page-components/invoice-approval/sections/selected-invoice/application/index.tsx",
+      "errors": 0,
+      "warnings": 3,
+      "total": 3
+    },
+    {
+      "file": "/components/ui-components/card/index.tsx",
+      "errors": 2,
+      "warnings": 1,
+      "total": 3
+    },
+    {
+      "file": "/components/ui-components/date-select/index.tsx",
+      "errors": 2,
+      "warnings": 1,
+      "total": 3
+    },
+    {
+      "file": "/components/ui-components/files/plain-file/index.tsx",
+      "errors": 3,
+      "warnings": 0,
+      "total": 3
+    },
+    {
+      "file": "/components/ui-components/inputs/email-input/index.tsx",
+      "errors": 2,
+      "warnings": 1,
+      "total": 3
+    },
+    {
+      "file": "/components/ui-components/inputs/password-input/index.tsx",
+      "errors": 3,
+      "warnings": 0,
+      "total": 3
+    },
+    {
+      "file": "/components/ui-components/modals/modal-small/index.tsx",
+      "errors": 2,
+      "warnings": 1,
+      "total": 3
+    },
+    {
+      "file": "/components/ui-components/tables/custom-table/tr-element/index.tsx",
+      "errors": 0,
+      "warnings": 3,
+      "total": 3
+    },
+    {
+      "file": "/helpers/constants/excommunicado.ts",
+      "errors": 3,
+      "warnings": 0,
+      "total": 3
+    },
+    {
+      "file": "/helpers/interfaces/others.interface.ts",
+      "errors": 3,
+      "warnings": 0,
+      "total": 3
+    },
+    {
+      "file": "/modules/accreditation/affiliate-companies/add-company/add-company-modal/add-company-content/modal-action.tsx",
+      "errors": 3,
+      "warnings": 0,
+      "total": 3
+    },
+    {
+      "file": "/modules/accreditation/affiliate-companies/document-actions/index.tsx",
+      "errors": 3,
+      "warnings": 0,
+      "total": 3
+    },
+    {
+      "file": "/modules/accreditation/bank-requisites/requisite/index.tsx",
+      "errors": 3,
+      "warnings": 0,
+      "total": 3
+    },
+    {
+      "file": "/modules/accreditation/comments/ui/load-more/index.tsx",
+      "errors": 3,
+      "warnings": 0,
+      "total": 3
+    },
+    {
+      "file": "/modules/accreditation/criteria/store/selectors.ts",
+      "errors": 1,
+      "warnings": 2,
+      "total": 3
+    },
+    {
+      "file": "/modules/accreditation/logs/store/provider.tsx",
+      "errors": 3,
+      "warnings": 0,
+      "total": 3
+    },
+    {
+      "file": "/modules/accreditation/logs/ui/table/index.tsx",
+      "errors": 3,
+      "warnings": 0,
+      "total": 3
+    },
+    {
+      "file": "/modules/accreditation/main-info/store/store.ts",
+      "errors": 3,
+      "warnings": 0,
+      "total": 3
+    },
+    {
+      "file": "/modules/accreditation/type-of-activity/ui/type-chooser.tsx",
+      "errors": 2,
+      "warnings": 1,
+      "total": 3
+    },
+    {
+      "file": "/modules/accreditation/type-of-activity/ui/work-types.tsx",
+      "errors": 3,
+      "warnings": 0,
+      "total": 3
+    },
+    {
+      "file": "/modules/document-viewer/index.tsx",
+      "errors": 3,
+      "warnings": 0,
+      "total": 3
+    },
+    {
+      "file": "/modules/download-to-excel/modal.tsx",
+      "errors": 3,
+      "warnings": 0,
+      "total": 3
+    },
+    {
+      "file": "/modules/files-display/plain-file-display/pdf-display/index.tsx",
+      "errors": 3,
+      "warnings": 0,
+      "total": 3
+    },
+    {
+      "file": "/store/query-cache/provider.tsx",
+      "errors": 3,
+      "warnings": 0,
+      "total": 3
+    },
+    {
+      "file": "/store/slices/invoice-approval.slice.ts",
+      "errors": 1,
+      "warnings": 2,
+      "total": 3
+    },
+    {
+      "file": "/store/slices/navigation.slice.ts",
+      "errors": 1,
+      "warnings": 2,
+      "total": 3
+    },
+    {
+      "file": "/utils/array.utils.ts",
+      "errors": 2,
+      "warnings": 1,
+      "total": 3
+    },
+    {
+      "file": "/components/layouts-components/accreditation-layout/error.tsx",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/components/page-components/(accreditation-security-flow)/accreditation-page/legal/ui/accreditation-filter/settings-modal/preset-item/index.tsx",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/components/page-components/(accreditation-security-flow)/early-accreditation/tabs/criteria.tsx",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/components/page-components/(accreditation-security-flow)/early-accreditation/tabs/index.tsx",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/components/page-components/(accreditation-security-flow)/selected-counterparty/tabs/criteria.tsx",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/components/page-components/(accreditation-security-flow)/selected-counterparty/tabs/documents.tsx",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/components/page-components/(accreditation-security-flow)/selected-counterparty/tabs/index.tsx",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/components/page-components/(accreditation-security-flow)/selected-foreign/content/index.tsx",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/components/page-components/(accreditation-security-flow)/selected-foreign/content/main-info.tsx",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/components/page-components/(accreditation-security-flow)/selected-physical/content/documents.tsx",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/components/page-components/(accreditation-security-flow)/selected-physical/content/index.tsx",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/components/page-components/(accreditation-user-flow)/individual-page/sections/bank/index.tsx",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/components/page-components/(accreditation-user-flow)/legal-pages/legal-early-accreditation-page/sections/send-layout/index.tsx",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/components/page-components/(accreditation-user-flow)/legal-pages/shared/header/index.tsx",
+      "errors": 1,
+      "warnings": 1,
+      "total": 2
+    },
+    {
+      "file": "/components/page-components/counterparties-page/index.tsx",
+      "errors": 1,
+      "warnings": 1,
+      "total": 2
+    },
+    {
+      "file": "/components/page-components/counterparties-page/ui/foreign.tsx",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/components/page-components/counterparties-page/ui/physical.tsx",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/components/page-components/curators-page/export-to-excel/index.tsx",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/components/page-components/invoice-approval/sections/status.tsx",
+      "errors": 0,
+      "warnings": 2,
+      "total": 2
+    },
+    {
+      "file": "/components/page-components/newsletter-page/index.tsx",
+      "errors": 1,
+      "warnings": 1,
+      "total": 2
+    },
+    {
+      "file": "/components/page-components/newsletter-page/newsletter-table/index.tsx",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/components/page-components/newsletter-page/newsletter-table/message-container/message-file/index.tsx",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/components/page-components/selected-ks/constants/statuses.ts",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/components/page-components/selected-ks/content/index.tsx",
+      "errors": 1,
+      "warnings": 1,
+      "total": 2
+    },
+    {
+      "file": "/components/page-components/selected-ks/content/requisites/documents.tsx",
+      "errors": 1,
+      "warnings": 1,
+      "total": 2
+    },
+    {
+      "file": "/components/ui-components/comment/index.tsx",
+      "errors": 1,
+      "warnings": 1,
+      "total": 2
+    },
+    {
+      "file": "/components/ui-components/drawer/drawer.tsx",
+      "errors": 1,
+      "warnings": 1,
+      "total": 2
+    },
+    {
+      "file": "/components/ui-components/inputs/code-input/index.tsx",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/helpers/constants/regular-expressions.ts",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/helpers/interfaces/activity.interface.ts",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/helpers/interfaces/messages.interface.ts",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/hooks/useTimer.hook.ts",
+      "errors": 1,
+      "warnings": 1,
+      "total": 2
+    },
+    {
+      "file": "/modules/accreditation/actions/actions.tsx",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/modules/accreditation/actions/store/store.ts",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/modules/accreditation/affiliate-companies/add-document/index.tsx",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/modules/accreditation/comments/store/store.ts",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/modules/accreditation/comments/ui/loader/index.tsx",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/modules/accreditation/criteria/loader.tsx",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/modules/accreditation/documents/loader.tsx",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/modules/accreditation/early-accreditation-switcher/index.tsx",
+      "errors": 1,
+      "warnings": 1,
+      "total": 2
+    },
+    {
+      "file": "/modules/accreditation/history/context/history-module-context.tsx",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/modules/accreditation/history/hooks/use-history.ts",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/modules/accreditation/ks/constants/statuses.ts",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/modules/accreditation/ks/table/index.tsx",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/modules/accreditation/main-info/counterparty-info/base-info-legal/index.tsx",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/modules/accreditation/main-info/loader.tsx",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/modules/accreditation/navigation/navigation.tsx",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/modules/accreditation/type-of-activity/ui/loader.tsx",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/modules/accreditation/type-of-activity/ui/renter-activities.tsx",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/modules/document-viewer/ui/modal-content/grid-or-frame/document-view.tsx",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/modules/document-viewer/ui/modal-content/grid-or-frame/index.tsx",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/modules/download-to-excel/index.tsx",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/modules/files-display/plain-file-display/html-display/index.tsx",
+      "errors": 1,
+      "warnings": 1,
+      "total": 2
+    },
+    {
+      "file": "/modules/files-display/plain-file-display/image-display/index.tsx",
+      "errors": 1,
+      "warnings": 1,
+      "total": 2
+    },
+    {
+      "file": "/modules/view-comments/comment/index.tsx",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/pages/accreditation/foreign/[id].tsx",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/pages/accreditation/physical/[id].tsx",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/pages/ks/[...data].tsx",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/store/features/selectors.ts",
+      "errors": 1,
+      "warnings": 1,
+      "total": 2
+    },
+    {
+      "file": "/store/form/selectors.ts",
+      "errors": 0,
+      "warnings": 2,
+      "total": 2
+    },
+    {
+      "file": "/utils/body-flow.ts",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/utils/event-helper.utils.ts",
+      "errors": 0,
+      "warnings": 2,
+      "total": 2
+    },
+    {
+      "file": "/utils/jwt.utils.ts",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/utils/status.utils.ts",
+      "errors": 2,
+      "warnings": 0,
+      "total": 2
+    },
+    {
+      "file": "/components/layouts-components/header/index.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/components/page-components/(accreditation-security-flow)/accreditation-page/legal/ui/actions/index.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/components/page-components/(accreditation-security-flow)/accreditation-page/shared/tabs/label.tsx",
+      "errors": 0,
+      "warnings": 1,
+      "total": 1
+    },
+    {
+      "file": "/components/page-components/(accreditation-security-flow)/early-accreditation/tabs/comments.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/components/page-components/(accreditation-security-flow)/early-accreditation/tabs/documents.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/components/page-components/(accreditation-security-flow)/early-accreditation/tabs/logs.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/components/page-components/(accreditation-security-flow)/selected-counterparty/tabs/comments.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/components/page-components/(accreditation-security-flow)/selected-counterparty/tabs/logs.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/components/page-components/(accreditation-security-flow)/selected-foreign/content/logs.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/components/page-components/(accreditation-security-flow)/selected-physical/content/logs.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/components/page-components/(accreditation-user-flow)/foreign-person-page/context/index.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/components/page-components/(accreditation-user-flow)/foreign-person-page/sections/documents/index.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/components/page-components/(accreditation-user-flow)/foreign-person-page/sections/main-info/index.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/components/page-components/(accreditation-user-flow)/foreign-person-page/sections/send/index.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/components/page-components/(accreditation-user-flow)/individual-page/context/index.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/components/page-components/(accreditation-user-flow)/individual-page/sections/documents/index.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/components/page-components/(accreditation-user-flow)/individual-page/sections/send/index.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/components/page-components/(accreditation-user-flow)/legal-pages/legal-early-accreditation-page/index.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/components/page-components/(accreditation-user-flow)/legal-pages/legal-entity-page/helpers/index.ts",
+      "errors": 0,
+      "warnings": 1,
+      "total": 1
+    },
+    {
+      "file": "/components/page-components/(accreditation-user-flow)/user-accreditation-page/foreign-person/actions/index.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/components/page-components/(accreditation-user-flow)/user-accreditation-page/index.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/components/page-components/(accreditation-user-flow)/user-accreditation-page/physical/actions/index.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/components/page-components/authorization-layout/check-container/index.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/components/page-components/authorization-layout/login-container/index.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/components/page-components/counterparties-page/ui/date-range-input/index.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/components/page-components/invoice-approval/loader.tsx",
+      "errors": 0,
+      "warnings": 1,
+      "total": 1
+    },
+    {
+      "file": "/components/page-components/invoice-approval/sections/filter/reset-button.tsx",
+      "errors": 0,
+      "warnings": 1,
+      "total": 1
+    },
+    {
+      "file": "/components/page-components/invoice-approval/sections/filter/setting-button.tsx",
+      "errors": 0,
+      "warnings": 1,
+      "total": 1
+    },
+    {
+      "file": "/components/page-components/invoice-approval/sections/header/index.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/components/page-components/invoice-approval/sections/selected-invoice/history/index.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/components/page-components/invoice-approval/sections/selected-invoice/hooks/useApplicationInit.hook.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/components/page-components/invoice-approval/sections/switcher/setting-toggle.tsx",
+      "errors": 0,
+      "warnings": 1,
+      "total": 1
+    },
+    {
+      "file": "/components/page-components/selected-ks/index.tsx",
+      "errors": 0,
+      "warnings": 1,
+      "total": 1
+    },
+    {
+      "file": "/components/ui-components/crumbs/crumbs-general/index.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/components/ui-components/file-card/file-card.tsx",
+      "errors": 0,
+      "warnings": 1,
+      "total": 1
+    },
+    {
+      "file": "/components/ui-components/inputs/date-input/index.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/components/ui-components/inputs/number-input/index.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/components/ui-components/inputs/text-input/index.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/components/ui-components/kbd/kbd.tsx",
+      "errors": 0,
+      "warnings": 1,
+      "total": 1
+    },
+    {
+      "file": "/components/ui-components/lists/titled-list/index.tsx",
+      "errors": 0,
+      "warnings": 1,
+      "total": 1
+    },
+    {
+      "file": "/components/ui-components/loaders/plain-loader/index.tsx",
+      "errors": 0,
+      "warnings": 1,
+      "total": 1
+    },
+    {
+      "file": "/components/ui-components/modals/popover/index.tsx",
+      "errors": 0,
+      "warnings": 1,
+      "total": 1
+    },
+    {
+      "file": "/components/ui-components/services/inn-input/index.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/components/ui-components/skeleton/index.tsx",
+      "errors": 0,
+      "warnings": 1,
+      "total": 1
+    },
+    {
+      "file": "/components/ui-components/tables/custom-table/th-element/table-drop-filter/index.tsx",
+      "errors": 0,
+      "warnings": 1,
+      "total": 1
+    },
+    {
+      "file": "/components/ui-components/tables/table-layout/index.tsx",
+      "errors": 0,
+      "warnings": 1,
+      "total": 1
+    },
+    {
+      "file": "/healthcheck.js",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/helpers/api/general/index.ts",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/helpers/api/physical-client/model.ts",
+      "errors": 0,
+      "warnings": 1,
+      "total": 1
+    },
+    {
+      "file": "/helpers/api/user/index.ts",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/helpers/api/user/model.ts",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/helpers/constants/api-router.ts",
+      "errors": 0,
+      "warnings": 1,
+      "total": 1
+    },
+    {
+      "file": "/helpers/constants/pagination.ts",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/helpers/interfaces/accreditation.interface.ts",
+      "errors": 0,
+      "warnings": 1,
+      "total": 1
+    },
+    {
+      "file": "/helpers/interfaces/foreign.ts",
+      "errors": 0,
+      "warnings": 1,
+      "total": 1
+    },
+    {
+      "file": "/helpers/interfaces/pagination.interface.ts",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/helpers/interfaces/physical.interface.ts",
+      "errors": 0,
+      "warnings": 1,
+      "total": 1
+    },
+    {
+      "file": "/helpers/types/global.d.ts",
+      "errors": 0,
+      "warnings": 1,
+      "total": 1
+    },
+    {
+      "file": "/hooks/useFilter.hook.ts",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/hooks/usePresets.hook.ts",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/modules/accreditation/affiliate-companies/add-company/add-company-modal/add-company-content/check-button.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/modules/accreditation/affiliate-companies/add-company/add-company-modal/add-company-content/input.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/modules/accreditation/affiliate-companies/add-company/add-company-modal/add-company-content/status.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/modules/accreditation/affiliate-companies/utils.ts",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/modules/accreditation/bank-requisites/index.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/modules/accreditation/criteria/store/type.d.ts",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/modules/accreditation/deals/export-to-excel/index.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/modules/accreditation/documents/document-list.tsx",
+      "errors": 0,
+      "warnings": 1,
+      "total": 1
+    },
+    {
+      "file": "/modules/accreditation/history/ui/history-result.tsx",
+      "errors": 0,
+      "warnings": 1,
+      "total": 1
+    },
+    {
+      "file": "/modules/accreditation/history/ui/history-table.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/modules/accreditation/main-info/counterparty-info/black-list-history/constants/routes.ts",
+      "errors": 0,
+      "warnings": 1,
+      "total": 1
+    },
+    {
+      "file": "/modules/accreditation/main-info/counterparty-info/black-list-history/history-item.tsx",
+      "errors": 0,
+      "warnings": 1,
+      "total": 1
+    },
+    {
+      "file": "/modules/accreditation/main-info/counterparty-info/counterparty-comment/index.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/modules/accreditation/navigation/navigation-by-contractor-type.tsx",
+      "errors": 0,
+      "warnings": 1,
+      "total": 1
+    },
+    {
+      "file": "/modules/confirm-with-comment/comment/CommentSection.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/modules/document-viewer/ui/modal-content/grid-or-frame/grid-view.tsx",
+      "errors": 0,
+      "warnings": 1,
+      "total": 1
+    },
+    {
+      "file": "/modules/download-to-excel/form/index.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/modules/files-display/plain-file-display/microsoft-display/index.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/modules/view-comments/comment/comment-list.tsx",
+      "errors": 0,
+      "warnings": 1,
+      "total": 1
+    },
+    {
+      "file": "/pages/api/auth/logout.ts",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/pages/early-accreditation/[id].tsx",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/pages/legal-entity/[id]/early.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/pages/legal-entity/[id]/index.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/pages/login.tsx",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/server.js",
+      "errors": 1,
+      "warnings": 0,
+      "total": 1
+    },
+    {
+      "file": "/store/form/type.d.ts",
+      "errors": 0,
+      "warnings": 1,
+      "total": 1
+    },
+    {
+      "file": "/store/utils.ts",
+      "errors": 0,
+      "warnings": 1,
+      "total": 1
+    },
+    {
+      "file": "/utils/type.utils.ts",
+      "errors": 0,
+      "warnings": 1,
+      "total": 1
+    }
+  ]
+}

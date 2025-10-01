@@ -1,0 +1,10 @@
+# echo "Running tests..."
+# echo "Running consistent-ids test..."
+# pnpm test:consistent-ids
+# echo "Running api test..."
+# pnpm test:api
+# echo "Running screenshots test..."
+# pnpm test:screenshots
+
+# echo "Building project..."
+# pnpm build 
