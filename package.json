@@ -8,7 +8,7 @@
 		"build": "next build --turbopack",
 		"start": "next start",
 		"lint": "eslint .",
-    "lint:fix": "eslint . --fix",
+		"lint:fix": "eslint . --fix",
 		"type-check": "tsc --noEmit",
 		"format": "prettier --write .",
 		"format:check": "prettier --check .",
@@ -23,13 +23,14 @@
 		"test:install-browsers": "playwright install",
 		"prepare": "husky",
 		"lint:tools:report": "cd lint-tools && npm run report",
-    "lint:tools:dashboard": "cd lint-tools && npm run dashboard",
-    "lint:tools:trends": "cd lint-tools && npm run trends",
-    "lint:tools:full": "cd lint-tools && npm run full"
+		"lint:tools:dashboard": "cd lint-tools && npm run dashboard",
+		"lint:tools:trends": "cd lint-tools && npm run trends",
+		"lint:tools:full": "cd lint-tools && npm run full"
 	},
 	"dependencies": {
 		"@types/axios": "^0.14.4",
 		"axios": "^1.12.2",
+		"jwt-decode": "^4.0.0",
 		"next": "15.5.4",
 		"react": "19.1.0",
 		"react-dom": "19.1.0",
