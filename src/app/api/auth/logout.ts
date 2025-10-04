@@ -5,12 +5,13 @@ import { NextApiRequest, NextApiResponse } from "next";
 const post = async (req: NextApiRequest, res: NextApiResponse) => {
   const access = req.cookies["access"];
   if (access) {
-    await fetch(`${process.env.NEXT_PUBLIC_URL}/auth/logout`, {
-      method: "POST",
-      headers: {
-        Authorization: `Bearer ${access}`,
-      },
-    }).catch(() => null);
+    // TODO: Здесь должна быть логика logout по ручке сервиса
+    // await fetch(`${process.env.NEXT_PUBLIC_URL}/auth/logout`, {
+    //   method: "POST",
+    //   headers: {
+    //     Authorization: `Bearer ${access}`,
+    //   },
+    // }).catch(() => null);
   }
 
   setCookieHandler(res, ["access", "refresh"], ["", ""]);

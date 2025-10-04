@@ -2,8 +2,8 @@ import { setCookieHandler } from ".";
 
 import { NextApiRequest, NextApiResponse } from "next";
 
-import jwtDecoderHelper from "~/shared/lib/utils/jwt.utils";
-import { ApiInterface } from "~/shared/model/interfaces/api.interface";
+import { ApiInterface } from "@/shared/model/interfaces/api.interface";
+import jwtDecoderHelper from "@/shared/utils/jwt.utils";
 import { ReturnedTokensI } from "~/shared/model/interfaces/token.interface";
 
 const API_URL = process.env.NEXT_PUBLIC_API;

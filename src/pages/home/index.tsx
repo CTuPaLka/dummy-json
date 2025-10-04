@@ -1,5 +1,5 @@
 import { ProductCard } from "@/entities/product/ui/ProductCard";
-import type { Product } from "@/shared/lib/types/product";
+import type { Product } from "@/shared/model/types/product";
 
 const sampleProducts: Product[] = [
   { id: "1", title: "Кружка", price: 499 },

@@ -1,6 +1,6 @@
 import Image from "next/image";
 
-import type { Product } from "@/shared/lib/types/product";
+import type { Product } from "@/shared/model/types/product";
 import { Button } from "@/shared/ui/Button";
 
 type ProductCardProps = {
