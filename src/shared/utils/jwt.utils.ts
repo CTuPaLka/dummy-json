@@ -1,3 +1,4 @@
+import { TokenI } from "../model/interfaces/token.interface";
 import { jwtDecode } from "jwt-decode";
 
 class JwtUtils {
@@ -7,15 +8,19 @@ class JwtUtils {
    * @returns {Object} Декодированные данные токена
    */
   decodedJWT(token: string | undefined) {
-    let objectFromToken = {};
+    let objectFromToken: { isExpired: boolean } = {
+      isExpired: true,
+    };
 
     if (!token) {
       return objectFromToken;
     }
 
     try {
-      const decoded = jwtDecode(token);
-      objectFromToken = { ...decoded };
+      const decoded = jwtDecode<TokenI>(token);
+      objectFromToken = {
+        isExpired: Date.now() > decoded.exp * 1000 - 2000 * 60,
+      };
     } catch (error) {
       console.error("[JwtUtils][decodedJWT] Error:", error);
     }

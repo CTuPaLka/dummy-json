@@ -2,19 +2,26 @@
 
 import React, { useState } from "react";
 
+import { useRouter } from "next/navigation";
+
+import AuthorizationApi from "@/shared/api/Authorization";
 import { Button } from "@/shared/ui/Button";
 
 export function LoginForm() {
-  const [email, setEmail] = useState("");
+  const [login, setLogin] = useState("");
   const [password, setPassword] = useState("");
   const [loading, setLoading] = useState(false);
+  const { push } = useRouter();
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setLoading(true);
     try {
-      await new Promise((resolve) => setTimeout(resolve, 600));
-      // Here we would call auth API
+      const data = await AuthorizationApi.login({ password, username: login });
+      if (data) {
+        void push("/");
+      }
+      throw new TypeError("Ошибка авторизации");
     } finally {
       setLoading(false);
     }
@@ -25,11 +32,11 @@ export function LoginForm() {
       onSubmit={handleSubmit}
       style={{ display: "grid", gap: 12, maxWidth: 360 }}>
       <label style={{ display: "grid", gap: 6 }}>
-        <span>Email</span>
+        <span>Login</span>
         <input
-          type="email"
-          value={email}
-          onChange={(e) => setEmail(e.target.value)}
+          // type="email"
+          value={login}
+          onChange={(e) => setLogin(e.target.value)}
           required
           style={{
             padding: 10,

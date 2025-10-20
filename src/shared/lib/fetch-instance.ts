@@ -109,6 +109,7 @@ export class FetchInstance {
   ): Promise<ApiInterface<T | ArrayBuffer | string | Blob> | ErrorInstance> {
     if (this.requestInterceptor) {
       const interceptedConfig = await this.requestInterceptor(url, config || {});
+
       if (!interceptedConfig) {
         return new ErrorInstance(undefined, 400, "Bad request");
       }
@@ -129,60 +130,47 @@ export class FetchInstance {
     if (localConfig.headers["Content-Type"] === "multipart/form-data") {
       delete localConfig["headers"]["Content-Type"];
     }
-
     try {
       const response = await fetch(`${this.baseUrl}${url}`, { ...localConfig });
       const headers = Object.fromEntries(response.headers.entries());
       let apiInterface;
-      switch (headers["content-type"]) {
-        case "application/json": {
-          apiInterface = {
-            error: null,
-            status: "success" as const,
-            requestId: response.headers.get("x-request-id") || "",
-            response: {
-              headers,
-            },
-            ...(await response.json()),
-          } satisfies ApiInterface<T>;
-          break;
-        }
-        case "plain/text": {
-          apiInterface = {
-            error: null,
-            status: "success" as const,
-            requestId: response.headers.get("x-request-id") || "",
-            response: {
-              headers,
-            },
-            data: await response.text(),
-          } satisfies ApiInterface<string>;
-          break;
-        }
-        case "blob": {
-          apiInterface = {
-            error: null,
-            status: "success" as const,
-            requestId: response.headers.get("x-request-id") || "",
-            response: {
-              headers,
-            },
-            data: await response.blob(),
-          } satisfies ApiInterface<Blob>;
-          break;
-        }
-        default: {
-          apiInterface = {
-            error: null,
-            status: "success" as const,
-            requestId: response.headers.get("x-request-id") || "",
-            response: {
-              headers,
-            },
-            data: await response.arrayBuffer(),
-          } satisfies ApiInterface<ArrayBuffer>;
-          break;
-        }
+      const contentType = (headers["content-type"] || "").toLowerCase();
+
+      if (contentType.includes("application/json")) {
+        apiInterface = {
+          error: null,
+          status: "success" as const,
+          requestId: response.headers.get("x-request-id") || "",
+          response: { headers },
+          data: await response.json(),
+        } satisfies ApiInterface<T>;
+      } else if (contentType.includes("text/plain")) {
+        apiInterface = {
+          error: null,
+          status: "success" as const,
+          requestId: response.headers.get("x-request-id") || "",
+          response: { headers },
+          data: await response.text(),
+        } satisfies ApiInterface<string>;
+      } else if (
+        contentType.includes("application/octet-stream") ||
+        contentType.includes("blob")
+      ) {
+        apiInterface = {
+          error: null,
+          status: "success" as const,
+          requestId: response.headers.get("x-request-id") || "",
+          response: { headers },
+          data: await response.blob(),
+        } satisfies ApiInterface<Blob>;
+      } else {
+        apiInterface = {
+          error: null,
+          status: "success" as const,
+          requestId: response.headers.get("x-request-id") || "",
+          response: { headers },
+          data: await response.arrayBuffer(),
+        } satisfies ApiInterface<ArrayBuffer>;
       }
 
       if (response.ok) {

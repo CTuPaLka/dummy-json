@@ -1,6 +1,11 @@
+"use client";
+
 import Link from "next/link";
 
+import { useGetUser } from "@/entities/user/hooks/use-get-user";
+
 export function Header() {
+  const { user } = useGetUser();
   return (
     <header
       style={{

@@ -21,7 +21,6 @@ const config = {
     "^~/hooks",
     "\\.module\\.scss$",
     "\\.svg|icon|SVG|Icon",
-    "^~/components|tap2visit-ui-kit",
     "^~/modules",
     "^~/utils",
     "^~/helpers",

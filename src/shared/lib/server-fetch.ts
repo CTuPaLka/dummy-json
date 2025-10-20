@@ -1,5 +1,5 @@
-import { FetchInstance } from "~/lib/fetch-instance";
+import { FetchInstance } from "./fetch-instance";
 
-export const serverInstance = new FetchInstance({
-  baseURL: process.env.NEXT_PUBLIC_URL,
+export const serverFetch = new FetchInstance({
+  baseURL: process.env.NEXT_PUBLIC_API,
 });

@@ -1,8 +1,10 @@
-import AuthorizationApi from "~/helpers/api/authorization";
+import AuthorizationApi from "../api/Authorization";
 
-export const DEFAULT_SECURE_REQUEST_INTERCEPTOR = async (url: string, config: RequestInit) => {
+export const DEFAULT_SECURE_REQUEST_INTERCEPTOR = async (config: RequestInit) => {
   const { access } = await AuthorizationApi.checkSession();
-  if (!access) return null;
+  if (!access) {
+    return null;
+  }
   return {
     ...config,
     headers: {

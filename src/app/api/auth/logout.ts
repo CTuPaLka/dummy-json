@@ -1,8 +1,8 @@
-import { setCookieHandler } from ".";
-
 import { NextApiRequest, NextApiResponse } from "next";
 
-const post = async (req: NextApiRequest, res: NextApiResponse) => {
+import { setCookieHandler } from "./route";
+
+export const POST = async (req: NextApiRequest, res: NextApiResponse) => {
   const access = req.cookies["access"];
   if (access) {
     // TODO: Здесь должна быть логика logout по ручке сервиса
@@ -14,18 +14,6 @@ const post = async (req: NextApiRequest, res: NextApiResponse) => {
     // }).catch(() => null);
   }
 
-  setCookieHandler(res, ["access", "refresh"], ["", ""]);
+  await setCookieHandler(["access", "refresh"], ["", ""]);
   return res.status(200).json({ message: "success" });
 };
-
-const router = async (req: NextApiRequest, res: NextApiResponse) => {
-  if (req.method === "POST") {
-    return post(req, res);
-  }
-
-  res.status(405).send("Method not allowed");
-};
-
-export default async function handler(req: NextApiRequest, res: NextApiResponse) {
-  return await router(req, res);
-}
